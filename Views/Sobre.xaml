@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             Title="Sobre"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="{StaticResource Gray400}">
+
+    <VerticalStackLayout VerticalOptions="CenterAndExpand"
+                         Padding="10">
+        <Label 
+            Text="Sobre"
+            TextColor="DarkOliveGreen"
+            FontFamily="Lugrasimo"
+            FontSize="35"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+        />
+
+        <Label
+            
+            Text=" O aplicativo foi desenvolvido baseado no conteúdo apresentado na agenda 13 de DS II"
+            TextColor="Black"
+            FontFamily="Lugrasimo"
+            FontSize="18"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            Padding="20"
+        />
+
+        <Label
+     
+            Text="Desenvolvedor: Amanda P. de Sousa"
+            TextColor="Black"
+            FontFamily="Lugrasimo"
+            FontSize="18"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            Padding="4"
+      
+        />
+
+        <Label
+     
+            Text="Data de desenvolvimento: 31/10/2024"
+            TextColor="Black"
+            FontFamily="Lugrasimo"
+            FontSize="18"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            Padding="4"
+        />
+
+        <Button Text="Voltar"
+                TextColor="White"
+                HorizontalOptions="Center" 
+                BackgroundColor="DarkOliveGreen" 
+                Clicked="Button_Clicked"
+        />
+
+
+
+
+    </VerticalStackLayout>
+</ContentPage>

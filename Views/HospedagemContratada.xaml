@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.HospedagemContratada"
+             Title="HospedagemContratada"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="{StaticResource Gray400}">
+    <VerticalStackLayout VerticalOptions="CenterAndExpand">
+
+        <Label Text="{Binding QuartoSelecionado.Descricao}"
+               TextColor="DarkOliveGreen"
+               FontSize="50"
+               FontFamily="Lugrasimo"
+               HorizontalTextAlignment="Center"
+        />
+
+        <Frame Margin="10" BackgroundColor="LightGray" BorderColor="DarkOliveGreen">
+            <HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label TextColor="Black"
+                           Text="Adulto: " />
+                    <Label Text="{Binding QntAdulto}"
+                           TextColor="DarkOliveGreen"
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label TextColor="Black"
+                           Text="  Criança: " />
+                    <Label Text="{Binding QntCrianca}"
+                           TextColor="DarkOliveGreen"
+                    />
+
+                </HorizontalStackLayout>
+                
+            </HorizontalStackLayout>
+        </Frame>
+
+        <Frame BorderColor="DarkOliveGreen" BackgroundColor="LightGray" Margin="10">
+
+            <Grid ColumnDefinitions="* , * , *"
+                  RowDefinitions="Auto , Auto">
+
+                <Label TextColor="black" Grid.Row="0" Grid.Column="0" Text="Check-in: "/>
+                <Label TextColor="Black" Grid.Row="0" Grid.Column="1" Text="Check-out: "/>
+                <Label TextColor="Black" Grid.Row="0" Grid.Column="2" Text="Estadia: "/>
+
+                <Label TextColor="DarkOliveGreen" 
+                       Grid.Row="1" Grid.Column="0" 
+                       Text="{Binding DataCheckIn, StringFormat= '{}{0:dd/MM/yyyy}' } "
+                />
+                <Label TextColor="DarkOliveGreen"
+                       Grid.Row="1" Grid.Column="1" 
+                       Text="{Binding DataCheckOut, StringFormat= '{}{0:dd/MM/yyyy}'} "
+                />
+                <Label TextColor="DarkOliveGreen" Grid.Row="1" Grid.Column="2" Text="{Binding Estadia}"/>
+                
+            </Grid>
+            
+        </Frame>
+
+        <Frame Margin="10" BackgroundColor="DarkOliveGreen" BorderColor="Black">
+            <HorizontalStackLayout>
+                <Label TextColor="Black" Text="Valor total: "/>
+                <Label TextColor="Black" Text="{Binding ValorTotal, StringFormat= '{}{0:c}'}"/>
+            </HorizontalStackLayout>
+        </Frame>
+
+        <Button Text="Voltar" 
+                HorizontalOptions="Center" 
+                Background="DarkOliveGreen" 
+                TextColor="White"
+                Clicked="Button_Clicked" 
+        />
+
+    </VerticalStackLayout>
+</ContentPage>

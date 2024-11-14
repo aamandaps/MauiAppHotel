@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.DetalhesQuartos"
+             Title="DetalhesQuartos"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="{StaticResource Gray400}">
+    <VerticalStackLayout VerticalOptions="CenterAndExpand" Padding="10">
+        <Label 
+            Text="Detalhes dos alojamentos"
+            TextColor="DarkOliveGreen"
+            FontFamily="Lugrasimo"
+            FontSize="35"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" 
+        />
+
+        <Frame Padding="10" BorderColor="DarkOliveGreen"  BackgroundColor="LightGrey" >
+
+            <VerticalStackLayout>
+
+
+                <Label
+                
+                  Text="Suíte Master Deluxe: "
+                  TextColor="DarkOliveGreen"
+                  FontFamily="Lugrasimo"
+                />
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Piscina particular, lareira, jacuzzi e muito mais!"
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label
+                    
+                        Text="Valor da Diária adulto: 3037" 
+                        TextColor="Black"
+                        
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label
+     
+                        Text="Valor da Diária criança: 2150" 
+                        TextColor="Black"
+         
+                    />
+
+                </HorizontalStackLayout>
+
+                <Label
+ 
+                     Text="Suíte Master: "
+                     TextColor="DarkOliveGreen"
+                     FontFamily="Lugrasimo"
+                />
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Vista privilegiada, lareira e mobilía!"
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Valor da Diária adulto: 1540" 
+                           TextColor="Black" 
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Valor da Diária criança: 1020" 
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+                <Label
+ 
+                    Text="Suíte Standard: "
+                    TextColor="DarkOliveGreen"
+                    FontFamily="Lugrasimo"
+                />
+
+                <HorizontalStackLayout>
+
+                    <Label Text="TV à cabo, wifi, confortável e bem localizada."
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Valor da Diária adulto: 890" 
+                           TextColor="Black" 
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Valor da Diária criança: 511" 
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+                <Label
+ 
+                    Text="Suíte Twin Deluxe: "
+                    TextColor="DarkOliveGreen"
+                    FontFamily="Lugrasimo"
+                />
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Dois banheiros mobília,camas por pessoa e varanda!"
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Valor da Diária adulto: 3390" 
+                           TextColor="Black" 
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Valor da Diária criança: 2210" 
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+                <Label
+ 
+                     Text="Suíte Twin Simples: "
+                     TextColor="DarkOliveGreen"
+                     FontFamily="Lugrasimo"
+                />
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Uma cama por pessoa ou casal!"
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Valor da Diária adulto: 1170" 
+                           TextColor="Black" 
+                    />
+
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout>
+
+                    <Label Text="Valor da Diária criança: 610" 
+                           TextColor="Black"
+                    />
+
+                </HorizontalStackLayout>
+
+            </VerticalStackLayout>
+
+        </Frame>
+        
+    </VerticalStackLayout>
+</ContentPage>
